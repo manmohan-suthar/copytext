@@ -1,0 +1,13 @@
+{
+  "name": "copytext-telegram-caption-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Telegram bot that retrieves video captions through the CopyText proxy API",
+  "type": "module",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
