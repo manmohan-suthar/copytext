@@ -1,6 +1,5 @@
 const token =
-  process.env.TELEGRAM_BOT_TOKEN ||
-  "9186856881:AAGucTDTga-mlWl3wfEmRhZYmDqIfzODiBU";
+  process.env.TELEGRAM_BOT_TOKEN;
 const proxyEndpoint =
   process.env.COPYTEXT_PROXY_URL || "https://copytext.app/proxy.php";
 const sessionCookie = process.env.COPYTEXT_COOKIE;
